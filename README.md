@@ -24,6 +24,17 @@ Interactive Tableau dashboard exploring Adidas' US sales performance across regi
 | `07_units_sold_2yr.png` | Monthly units sold over the full 2020–2021 period, by region |
 | `08_total_sales_2yr.png` | Monthly total sales over the full 2020–2021 period, by region, with value labels |
 
+## Screenshots
+
+![Operating profit treemap](01_operation_profit_treemap.png)
+![Total sales by sale methods](02_total_sales_by_sale_methods.png)
+![Operating profit map by state](03_operating_profit_map_states.png)
+![Total sales map, West region](04_total_sales_map_west.png)
+![Sales by retailer](05_sales_by_retailer.png)
+![Total sales by region](06_total_sales_by_region.png)
+![Units sold over 2 years](07_units_sold_2yr.png)
+![Total sales over 2 years](08_total_sales_2yr.png)
+
 ## Tech stack
 
 Tableau Desktop — dashboard build (interactive filters on region, product category, and retailer)
