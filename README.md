@@ -11,6 +11,14 @@ Interactive Tableau dashboard exploring Adidas' US sales performance across regi
 - **A handful of states drive outsized profit margins.** New York, Florida, Texas, and California post the highest operating profit as a % of total, each contributing between 5–7% individually, while many Midwest and interior states sit below 1%.
 - **Sales are seasonal.** Units sold and revenue both peak in Q3 (July–August) and again in Q4 (December), consistent with back-to-school and holiday shopping cycles.
 
+## Integrated marketing takeaway
+
+2021's growth wasn't just bigger than 2020 — it was structurally different, and that shift points to a clear marketing strategy:
+
+- **Insight:** Growth was driven almost entirely by the shift to e-commerce, concentrated in the West (led by California) and a handful of high-margin states (NY, FL, TX, CA), and delivered through region-specific retail partners rather than a uniform national mix.
+- **Implication:** A flat, one-size-fits-all national campaign would misallocate spend — the growth, and the highest-margin dollars, are concentrated in specific channels, regions, and retail relationships.
+- **Recommendation:** Reallocate media and co-marketing spend toward digital channels, prioritize West Coast and high-margin state markets for targeted investment, lean into regional retail partnerships (West Gear in the West, Sports Direct in the South, Foot Locker in the Northeast/Midwest), and time major campaign pushes to the Q3 back-to-school and Q4 holiday peaks where demand already surges.
+
 ## Dashboard views
 
 | Screenshot | Description |
